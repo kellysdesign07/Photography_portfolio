@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+    overscroll-behavior-y: none;
+}
+
+.hero_container{
+    display: flex;
+    gap: 0px;
+    flex-direction: column;
+    position: relative; 
+}
+
+.hero_container img{
+    display: block;
+}
+
+.hero_container > a{
+  position: absolute;
+  top: 80%;
+  left: 90%;
+  transform: translate(-50%, -50%);
+  color: #333333;
+  border: 1.5px solid #333333;
+}
+
+.hero_container > a:hover{
+    color: #f5f5f5;
+    background-color: #333333;
+}
+
+.hero_text_container{
+    display: flex;
+    gap: 0;
+    padding: 20px;
+    margin: 0px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.card_main_container{
+display: flex;
+justify-content: center;
+flex-direction: column;
+gap: 20px;
+}
+
+.card_row_container{
+display: flex;
+justify-content: center;
+flex-direction: row;
+flex: 1;
+gap: 20px;
+}
+
+.carda{
+width: 200px;
+height: 150px;
+background-color: grey;
+transition: filter 0.3s ease;
+overflow: hidden;
+border-radius: 10px;
+
+}
+.card:hover{
+    filter: brightness(80%);
+}
+
+.card_img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+
+[id] {
+    scroll-margin-top: 150px;
+}
+
+/* Entire collection */
+.carousel{
+margin: 0 auto;
+margin-bottom: 30px;
+width: 100vw;
+display: flex;
+overflow-x: none;
+border: none;
+}
+
+/* Hides scrollbar on carousel */
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+
+/* Collection of card elements */
+.group{
+    display: flex;
+    gap: 1em;
+    animation: spin 20s infinite linear;
+    padding-right: 1em;
+}
+
+/* Individual cards */
+.card{
+    flex: 0 0 15em;
+height: 20em;
+padding: 0em;
+background-color: #C16C69;
+font-size: 1rem;
+border-radius: .2em;
+text-align: center;
+align-content: center;
+}
+
+/* Animation */
+@keyframes spin{
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+/* Image within each card */
+.cImg{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    border-radius: .2em;
+}
+
+.button_container{
+display: flex;
+max-width: 150px;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+margin: 0 auto;
+padding: 10px 30px 10px 30px;
+border-radius: 50px;
+border: 1.5px solid #333333;
+text-decoration: none;
+background-color: transparent;
+color: #333333;
+cursor: pointer;
+transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.button_container:hover{
+    background-color: #333333;
+    color: #f5f5f5;
+    
+}
+
+.showcase_parent_container{
+    margin: 30px 100px 30px 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+    gap: 20px;
+}
+
+.showcase_container{
+margin: 30px 0px 30px 0px;
+height: 300px;
+border-radius: 20px;
+overflow: hidden;
+}
+.sc_left{
+    flex: 1;
+}
+
+.sc_right{
+    flex: 2;
+}
+
+.card_img{
+    object-fit: cover;
+}
+
+.form_container{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.form_container > form{
+    display: flex;
+    flex-direction: column;
+}
+
+form > input, textarea{
+    margin-top: 5px;
+}
+
+.about_container{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+

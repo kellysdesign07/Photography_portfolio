@@ -1,0 +1,101 @@
+.hero_description_copy {
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 1.2rem;
+  font-weight: 400;
+  font-style: normal;
+  color: #F5F5F5;
+  text-decoration: none;
+}
+
+.navbar_content, .dropbtn {
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 1.2rem;
+  font-weight: 800;
+  font-style: normal;
+  color: #F5F5F5;
+  text-decoration: none;
+}
+
+.navbar_content > li {
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 1.2rem;
+  font-weight: 800;
+  font-style: normal;
+  color: #F5F5F5;
+  text-decoration: none;
+}
+
+p{
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  color: #333333;
+  text-decoration: none;
+}
+
+footer > ul > li {
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  color: #F5F5F5;
+  text-decoration: none;
+}
+
+body > .button_container{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 1.2rem;
+  font-weight: 800;
+  font-style: normal;
+  color: #333333;
+  text-decoration: none;
+}
+
+h2{
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  color: #333333;
+  text-decoration: none;
+}
+
+form > label{
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 0.9rem;
+  font-weight: 600;
+  font-style: normal;
+  color: #333333;
+  text-decoration: none;
+}
+
+form > input, textarea{
+  font-family: Arial, Helvetica, sans-serif;
+  font-optical-sizing: auto;
+   font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  color: #333333;
+  text-decoration: none;
+}
+
+a{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: inherit;
+}

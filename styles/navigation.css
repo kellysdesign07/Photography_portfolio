@@ -1,0 +1,132 @@
+/* Navigation Bar */
+nav{
+    width: 100vw;
+    height: 100px;
+    padding: 10px;
+    padding-right: 100px;
+    background-color: #333333;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    margin: 0;
+    flex: 1;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    box-shadow: 0px 1px 20px;
+}
+
+/* Navigation Content */
+.navbar_content {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 100px;
+    justify-content: center;
+    list-style: none;
+    align-items: center;
+}
+
+.navbar_content > li > a{
+    text-decoration: none;
+    color: #F5F5F5;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: inherit;  
+  border: none;
+  outline: none;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #333333;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content > a:nth-child(even){
+    background-color: #3a3a3a;
+}
+
+.dropdown-content a {
+  float: none;
+  color: #F5F5F5;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  transition: color 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  color: #EE8434;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.navbar_content > li:hover{
+    text-decoration: underline;
+}
+
+.navbar_content > .button_container:not(){
+text-decoration: underline;
+}
+
+[cnt]:not(){
+    text-decoration: underline;
+}
+
+.dropbtn:hover{
+     text-decoration: underline;
+}
+
+/* Footer Container */
+footer{
+    width: 100vw;
+    height: 150px;
+    padding: 50px 100px 0px 0px;
+    gap: 100px;
+    background-color: #333333;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0;
+    
+}
+
+/* Footer Content */
+.footer_content{
+    list-style-type: none;
+    display:inline-block;
+    line-height: 1.8;
+    column-count: 4;
+}
+
+.footer_end_column{
+    break-after: column;
+}
+
+footer > ul > li > a{
+    text-decoration: none;
+    color: #F5F5F5;
+    transition: color 0.3s ease, color 0.3s ease;
+}
+
+footer > ul > li > a:hover{
+    color: #EE8434;
+}
